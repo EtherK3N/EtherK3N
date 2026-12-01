@@ -1,10 +1,11 @@
-# EtherK3n
+# EtherK3N
 
-Practical software developer focused on web standards, e-commerce operations, and Python automation. Active contributor to production open-source codebases.
+Practical software developer focused on web standards, e-commerce operations, Python automation, and systems programming. Active contributor to production open-source codebases.
 
 [![freeCodeCamp Responsive Web Design](https://img.shields.io/badge/freeCodeCamp-Responsive_Web_Design-0a0a23?style=flat-square&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/certification/etherk3n/responsive-web-design-v9)
-[![Google Cloud Generative AI](https://img.shields.io/badge/Google_Cloud-Intro_to_Generative_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/28095536)
-[![Gitea Contributor](https://img.shields.io/badge/Gitea-Merged_Contributor-609926?style=flat-square&logo=gitea&logoColor=white)](https://github.com/go-gitea/gitea/pulls?q=is%3Apr+author%3AEtherK3N)
+[![Google Cloud Responsible AI](https://img.shields.io/badge/Google_Cloud-Responsible_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/29087979)
+[![Google Cloud LLMs](https://img.shields.io/badge/Google_Cloud-Large_Language_Models-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/29087685)
+[![Gitea Contributor](https://img.shields.io/badge/Gitea-3_Merged_PRs-609926?style=flat-square&logo=gitea&logoColor=white)](https://github.com/go-gitea/gitea/pulls?q=is%3Apr+author%3AEtherK3N+is%3Amerged)
 
 ---
 
@@ -13,25 +14,42 @@ Practical software developer focused on web standards, e-commerce operations, an
 | Credential | Issuer | Verification |
 | :--- | :--- | :--- |
 | **Responsive Web Design Developer** | freeCodeCamp | [Verify Certificate](https://www.freecodecamp.org/certification/etherk3n/responsive-web-design-v9) |
-| **Introduction to Generative AI** | Google Cloud | [Verify Completion Badge](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/28095536) |
+| **Responsible AI: Applying AI Principles with Google Cloud** | Google Cloud | [Verify Badge](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/29087979) |
+| **Introduction to Large Language Models** | Google Cloud | [Verify Badge](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/29087685) |
+| **Introduction to Generative AI** | Google Cloud | [Verify Badge](https://www.skills.google/public_profiles/890d6291-9149-4e65-9136-817ffa41db96/badges/28095536) |
 
 ---
 
 ### Open Source Contributions
 
-Production contributions merged into upstream repositories:
+#### Merged Upstream
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| **[Gitea #39283](https://github.com/go-gitea/gitea/pull/39283)** | Fixed SSH and GPG key verification paths on Windows platforms | Merged |
+| **[Gitea #40400](https://github.com/go-gitea/gitea/pull/40400)** | Centered notification badge count and normalized dimensions across high-DPI displays | Merged |
 | **[Gitea #39285](https://github.com/go-gitea/gitea/pull/39285)** | Converted invalid interactive elements into semantic, accessible buttons | Merged |
+| **[Gitea #39283](https://github.com/go-gitea/gitea/pull/39283)** | Fixed SSH and GPG key verification paths on Windows platforms | Merged |
+
+#### Open / Under Review
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **[Caddy #8438](https://github.com/caddyserver/caddy/pull/8438)** | Route `cert_obtained` TLS events to the active context after config reload | Open |
+| **[Qdrant Client #1439](https://github.com/qdrant/qdrant-client/pull/1439)** | Align `score_threshold` direction with synthetic scores on Euclid/Manhattan metrics | Open |
+| **[Microsoft MarkItDown #2457](https://github.com/microsoft/markitdown/pull/2457)** | Repair unindexed numbering definitions in the DOCX preprocessor | Open |
+
+---
+
+### Selected Projects
+
+- **[ArmoniComposer](https://github.com/EtherK3N/ArmoniComposer)** — Standalone C++17 / JUCE DAW and multi-keyboard live loop station. Disambiguates up to 16 standard USB keyboards via Win32 Raw Input (VID/PID fingerprinting), with PolyBLEP virtual analog synthesis, 4-pole Moog ladder filter, 3-band parametric EQ, and 24-bit WAV / MIDI Type 1 export.
 
 ---
 
 ### Technical Focus & Toolkit
 
-- **Frontend & Web Standards:** Semantic HTML5, responsive modern CSS (Grid, Flexbox, media queries), vanilla JavaScript (DOM manipulation, asynchronous workflows).
-- **Backend & Automation:** Python (automation scripts, data extraction, asynchronous runtime), REST APIs, Git version control.
+- **Frontend & Web Standards:** Semantic HTML5, modern CSS (Grid, Flexbox, responsive design), vanilla JavaScript (DOM manipulation, async workflows).
+- **Backend, Systems & Automation:** Python (async automation, data extraction, CLI tooling), Go (upstream bug fixes & unit testing), C++17 / JUCE, REST APIs, Git.
 - **Digital Operations:** WordPress & WooCommerce end-to-end management, WebP image asset pipelines, on-page technical SEO.
 
 ---
